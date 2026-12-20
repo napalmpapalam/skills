@@ -259,6 +259,8 @@ use crate::context::Context;
 ## Modularity
 
 - **The second copy is the signal, not the third.** The usual "three similar lines beat a premature abstraction" produced copy-paste here. Search the crate before writing a helper. The same expression, call prefix, check, or literal written twice → a `fn`, a `const`, or a wrapper. The same cleanup in two branches → one exit path. A second implementation of what a module already does → extend that module.
+- **A bug in a copy: delete the copy.**
+- **A small diff is no reason to keep dead code.**
 - **DRY is about knowledge, not look** — two blocks that look alike but change for different reasons stay separate
 - No speculative generics — start concrete, generalize when justified
 
